@@ -18,7 +18,7 @@ Ce projet propose une implémentation pure et minimaliste d'un **neurone artific
 git clone git@github.com:bancofenelon/Artificial_neuron.git
 cd Artificial_neuron
 
-# 2. Installer la seule dépendance requise
+# 2. Installer le dépendances
 pip install numpy scikit-learn
 ```
 
